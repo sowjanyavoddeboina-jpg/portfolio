@@ -1,75 +1,69 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Voddeboina Sowjanya | Portfolio</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
-    body { background: #f8fafc; color: #1e293b; line-height: 1.6; }
-    header { background: #0f172a; color: #ffffff; text-align: center; padding: 50px 20px; }
-    header h1 { font-size: 2rem; margin-bottom: 8px; }
-    header p { color: #cbd5e1; margin-bottom: 16px; }
-    .links a { color: #38bdf8; text-decoration: none; margin: 0 10px; font-weight: bold; }
-    .container { max-width: 900px; margin: 30px auto; padding: 0 20px; }
-    section { background: #ffffff; padding: 24px; border-radius: 8px; margin-bottom: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
-    h2 { color: #0f172a; margin-bottom: 14px; border-bottom: 2px solid #e2e8f0; padding-bottom: 6px; }
-    .skills span { display: inline-block; background: #e0f2fe; color: #0369a1; padding: 6px 12px; border-radius: 16px; margin: 4px; font-size: 0.9rem; font-weight: bold; }
-    .project { margin-bottom: 18px; padding-bottom: 14px; border-bottom: 1px solid #f1f5f9; }
-    .project:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
-    .project h3 { margin-bottom: 4px; color: #0284c7; }
-    .project a { display: inline-block; margin-top: 6px; color: #0f172a; font-weight: bold; text-decoration: underline; }
-    footer { text-align: center; padding: 20px; color: #64748b; font-size: 0.9rem; }
-  </style>
-</head>
-<body>
-  <header>
-    <h1>Voddeboina Sowjanya</h1>
-    <p>Full-Stack &amp; Frontend Software Developer | Hyderabad, India</p>
-    <div class="links">
-      <a href="https://github.com" target="_blank">GitHub</a>
-      <a href="https://linkedin.com" target="_blank">LinkedIn</a>
-      <a href="mailto:sowjanyavoddeboina@gmail.com">Email</a>
-    </div>
-  </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio of Sowjanya Voddeboina — full-stack software developer working with Python, Django, React, and JavaScript." />
+    <title>Sowjanya Voddeboina — Full-stack developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Sowjanya home"><span>SV</span><strong>Sowjanya<br />Voddeboina</strong></a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#top">Home</a><a href="#about">About Me</a><a href="#skills">Skills</a><a href="#work">Projects</a><a href="#contact">Contact</a><a href="Voddeboina_Sowjanya_Resume.pdf" download>Resume</a>
+      </nav>
+      <a class="header-cta" href="#contact">Let’s talk <span>↘</span></a>
+    </header>
 
-  <div class="container">
-    <section>
-      <h2>About Me</h2>
-      <p>MCA graduate (CGPA: 8.8) and aspiring Software Developer skilled in building full-stack and responsive web applications using Python, Django, JavaScript (ES6+), React.js, HTML5, CSS3, and Tailwind CSS.</p>
-    </section>
+    <main id="top">
+      <section class="hero section-shell">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> Available for opportunities · Hyderabad, India</p>
+          <h1>Building <em>useful</em><br />things for the web.</h1>
+          <p class="hero-intro">I’m Sowjanya, a full-stack developer who turns thoughtful ideas into clear, reliable digital experiences — from responsive interfaces to the APIs behind them.</p>
+          <div class="hero-actions"><a class="button button-dark" href="#work">See my work <span>↓</span></a><a class="button button-light" href="Voddeboina_Sowjanya_Resume.pdf" target="_blank">View Resume <span>↗</span></a><a class="text-link" href="Voddeboina_Sowjanya_Resume.pdf" download>Download <span>↓</span></a></div>
+        </div>
+        <div class="hero-art" aria-label="Abstract illustration">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="sun"><span>SV</span></div>
+          <div class="art-label label-one">design<br />with intent</div><div class="art-label label-two">code<br />with care</div>
+          <div class="art-star">✳</div><div class="art-line"></div>
+        </div>
+      </section>
 
-    <section>
-      <h2>Technical Skills</h2>
-      <div class="skills">
-        <span>Python</span><span>Django</span><span>JavaScript (ES6+)</span><span>React.js</span>
-        <span>HTML5</span><span>CSS3</span><span>Tailwind CSS</span><span>REST APIs</span>
-        <span>SQL / SQLite</span><span>Git &amp; GitHub</span>
-      </div>
-    </section>
+      <section class="ticker" aria-label="Skills"><div>PYTHON <i>✳</i> DJANGO <i>✳</i> REACT.JS <i>✳</i> JAVASCRIPT <i>✳</i> REST APIS <i>✳</i> UI ENGINEERING <i>✳</i></div></section>
 
-    <section>
-      <h2>Projects</h2>
-      <div class="project">
-        <h3>Django Expense Tracker</h3>
-        <p>Full-stack personal finance web app built with Python, Django, HTML, CSS, and SQLite to manage daily expenses, income entries, and monthly budgets.</p>
-        <a href="https://github.com" target="_blank">View Code on GitHub</a>
-      </div>
-      <div class="project">
-        <h3>Digital Clock Web App</h3>
-        <p>Interactive real-time digital clock application built with JavaScript, HTML5, and CSS3.</p>
-        <a href="https://github.com" target="_blank">View Code on GitHub</a>
-      </div>
-      <div class="project">
-        <h3>Interactive Counter App</h3>
-        <p>Dynamic state-driven counter application demonstrating DOM manipulation and event handling.</p>
-        <a href="https://github.com" target="_blank">View Code on GitHub</a>
-      </div>
-    </section>
-  </div>
+      <section id="about" class="about section-shell">
+        <div class="section-kicker"><span>01</span><span>About me</span></div>
+        <div class="about-grid"><h2>Curious by nature.<br /><em>Practical</em> by craft.</h2><div class="about-body"><p class="lead">I’m an MCA graduate and aspiring software developer who enjoys the space where logic meets good design.</p><p>My work spans Python and Django on the backend, and React, JavaScript, and Tailwind CSS on the frontend. I care about clean structure, responsive details, and building products that feel easy to use.</p><div class="quick-facts"><div><strong>8.8</strong><span>MCA CGPA</span></div><div><strong>3+</strong><span>Project builds</span></div><div><strong>∞</strong><span>Things to learn</span></div></div></div></div>
+      </section>
 
-  <footer>
-    &copy; 2026 Voddeboina Sowjanya
-  </footer>
-</body>
+      <section id="skills" class="skills section-shell"><div class="section-kicker"><span>02</span><span>Skills & tools</span></div><div class="skill-pills"><span>🐍 Python</span><span>◆ JavaScript</span><span>⚛ React.js</span><span>▣ Django</span><span>&lt;/&gt; HTML5</span><span>◈ CSS3</span><span>◫ Tailwind CSS</span><span>▤ REST APIs</span><span>◉ SQLite</span><span>⌘ Git & GitHub</span><span>◌ SQL</span><span>▧ VS Code</span></div></section>
+
+      <section id="work" class="work section-shell">
+        <div class="section-kicker"><span>02</span><span>Selected work</span><a href="https://github.com/" target="_blank">GitHub profile ↗</a></div>
+        <div class="work-heading"><h2>A few things I’ve<br /><em>made recently.</em></h2><p>Projects that show how I think, build, and solve.</p></div>
+         <div class="project-list">
+          <article class="project-card project-featured"><div class="project-top"><span class="project-number">01 / 03</span><span class="project-type">Full-stack · Django</span></div><div class="project-visual expense-visual"><div class="window-bar"><i></i><i></i><i></i><span>expense_tracker / dashboard</span></div><div class="dashboard"><div class="dash-total"><small>THIS MONTH</small><strong>₹ 24,680</strong><span>↑ 12.4% from last month</span></div><div class="chart"><span style="height: 40%"></span><span style="height: 62%"></span><span style="height: 48%"></span><span style="height: 78%"></span><span style="height: 56%"></span><span style="height: 90%"></span><span style="height: 70%"></span></div></div></div><div class="project-info"><h3>Expense tracker</h3><p>A personal finance dashboard for making everyday money decisions clearer.</p><div class="tags"><span>Python</span><span>Django</span><span>SQLite</span><span>CRUD</span></div><a href="https://github.com/" target="_blank" class="project-link">View project <span>↗</span></a></div></article>
+          <article class="project-card"><div class="project-top"><span class="project-number">02 / 03</span><span class="project-type">Frontend · React</span></div><div class="project-visual react-visual"><div class="react-mark">&lt;/&gt;</div><div class="floating-pill pill-one">useState()</div><div class="floating-pill pill-two">Reusable UI</div><div class="floating-pill pill-three">✨</div></div><div class="project-info"><h3>Interactive web apps</h3><p>Modular React experiences built with reusable components and thoughtful state.</p><div class="tags"><span>React</span><span>Hooks</span><span>Tailwind</span></div><a href="https://github.com/" target="_blank" class="project-link">View project <span>↗</span></a></div></article>
+          <article class="project-card"><div class="project-top"><span class="project-number">03 / 03</span><span class="project-type">Frontend · APIs</span></div><div class="project-visual api-visual"><div class="api-code"><span><b>GET</b> /api/projects</span><span><b>200</b> { data: [...] }</span><span><b>POST</b> /api/contact</span></div><div class="api-orbit">JSON</div></div><div class="project-info"><h3>API integrations</h3><p>Dynamic pages that connect real data to responsive, interactive interfaces.</p><div class="tags"><span>JavaScript</span><span>REST</span><span>JSON</span></div><a href="https://github.com/" target="_blank" class="project-link">View project <span>↗</span></a></div></article>
+          <article class="project-card extra-project"><div class="project-top"><span class="project-number">04 / 05</span><span class="project-type">Frontend · JavaScript</span></div><div class="project-visual react-visual"><div class="react-mark">FORM</div></div><div class="project-info"><h3>Validated form flows</h3><p>Accessible forms with client-side validation and clear user feedback.</p><div class="tags"><span>JavaScript</span><span>DOM</span><span>CSS3</span></div><a href="https://github.com/" target="_blank" class="project-link">GitHub ↗</a></div></article>
+          <article class="project-card extra-project"><div class="project-top"><span class="project-number">05 / 05</span><span class="project-type">Responsive UI</span></div><div class="project-visual api-visual"><div class="react-mark">UI</div></div><div class="project-info"><h3>Responsive UI systems</h3><p>Mobile-first layouts that stay consistent across screen sizes.</p><div class="tags"><span>HTML5</span><span>CSS3</span><span>Tailwind</span></div><a href="https://github.com/" target="_blank" class="project-link">GitHub ↗</a></div></article>
+        </div><button class="view-more" type="button">View more projects ↓</button>
+      </section>
+
+      <section class="github section-shell"><div class="section-kicker"><span>04</span><span>GitHub activity</span><a href="https://github.com/" target="_blank">Open profile ↗</a></div><div class="github-card"><strong>GitHub contributions</strong><div class="calendar"></div><p>Projects, experiments, and code practice.</p></div></section>
+
+      <section id="journey" class="journey section-shell"><div class="section-kicker"><span>03</span><span>Journey & toolkit</span></div><div class="journey-grid"><div><h2>Learning is part<br />of the <em>build.</em></h2><p class="journey-copy">Every project has been a chance to get a little sharper — from modeling data to finding the small interaction that makes a page feel right.</p><div class="language-note"><span>Languages</span><strong>English · Telugu · Hindi</strong></div></div><div class="timeline"><div class="timeline-item"><span class="timeline-year">MCA</span><div><h3>Master of Computer Applications</h3><p>Princeton PG College of Information Technology · CGPA 8.8 / 10</p></div></div><div class="timeline-item"><span class="timeline-year">B.Sc.</span><div><h3>B.Sc. — Mathematics, Statistics & Computer Science</h3><p>Megha Women’s Degree College · CGPA 8.77 / 10</p></div></div><div class="timeline-item"><span class="timeline-year">Certificate</span><div><h3>Mahindra Pride</h3><p>Professional development certification</p></div></div></div></div><div class="toolkit"><span>Python</span><span>Django</span><span>JavaScript ES6+</span><span>React.js</span><span>HTML5</span><span>CSS3</span><span>Tailwind CSS</span><span>SQL</span><span>Git & GitHub</span><span>REST APIs</span><span>SQLite</span><span>VS Code</span></div></section>
+
+      <section id="contact" class="contact section-shell"><div class="contact-card"><div class="contact-spark">✳</div><p class="eyebrow">Have a project in mind?</p><h2>Let’s make something<br /><em>worth using.</em></h2><a class="contact-email" href="mailto:sowjanyavoddeboina@gmail.com">sowjanyavoddeboina@gmail.com <span>↗</span></a><div class="contact-bottom"><span>Open to software developer & full-stack roles</span><span>+91 63051 21432</span></div><div class="contact-socials"><a href="https://linkedin.com/" target="_blank">LinkedIn ↗</a><a href="https://github.com/" target="_blank">GitHub ↗</a></div><form class="contact-form" action="mailto:sowjanyavoddeboina@gmail.com" method="post" enctype="text/plain"><input name="name" placeholder="Your name" required /><input name="email" type="email" placeholder="Your email" required /><textarea name="message" placeholder="Your message" rows="3" required></textarea><button class="button button-light" type="submit">Send message ↗</button></form></div></section>
+    </main>
+    <footer class="site-footer section-shell"><span>© 2026 Sowjanya Voddeboina</span><div><a href="https://linkedin.com/" target="_blank">LinkedIn ↗</a><a href="https://github.com/" target="_blank">GitHub ↗</a></div></footer>
+    <script src="script.js"></script>
+  </body>
 </html>
